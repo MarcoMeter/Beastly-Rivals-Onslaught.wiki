@@ -15,7 +15,7 @@ It is recommended to understand the basics of the game engine Unity. Being able 
 
 ## 2. Development Environment
 
-In order to get started, you have to download and install [Unity](https://unity3d.com/get-unity/download). This tutorial is based on version2017.1.0f1. Besides Unity, you'll need a C# sharp IDE like Visual Studio or MonoDevelop. The Unity setup is capable of installing one of these IDEs for you. The next step is to clone this git repository or to download <a href="http://civ-git.hochschule-rhein-waal.de/Leckofunny/BRO-Learning-AI/repository/archive.zip?ref=master">the archive</a>. As soon as you open the project inside of Unity, you may open the scene "\BRO-Learning-AI\Assets\BRO Game\MainMenu.unity".  This is the scene where the game itself starts and where you can run your implemented AI.
+In order to get started, you have to download and install [Unity](https://unity3d.com/get-unity/download). This tutorial is based on version2017.1.0f1. Besides Unity, you'll need a C# sharp IDE like Visual Studio or MonoDevelop. The Unity setup is capable of installing one of these IDEs for you. The next step is to clone this git repository or to download <a href="https://github.com/MarcoMeter/Beastly-Rivals-Onslaught/archive/master.zip">the archive</a>. As soon as you open the project inside of Unity, you may open the scene "\BRO-Learning-AI\Assets\BRO Game\MainMenu.unity".  This is the scene where the game itself starts and where you can run your implemented AI.
 
 ## 3. Implementing the AIBase class
 
