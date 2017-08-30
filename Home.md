@@ -19,7 +19,7 @@ BRO offers the opportunity to develop computer controlled players by using the a
 
 ## Technical Documentation
 
-This prototype is developed with the game engine Unity 2017.1.0b6. The networking is done with the middleware Photon Bolt.
+This prototype is developed with the game engine Unity 2017.1.0f3. The networking is done with the middleware Photon Bolt.
 
 **AI Framework**
 
